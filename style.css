@@ -1,0 +1,382 @@
+/* =================================
+   خطوة رقمية - التصميم العام
+================================= */
+
+:root {
+    --primary: #326eae;
+    --primary-dark: #24588f;
+    --primary-light: #eaf2fa;
+    --background: #f5f6f8;
+    --white: #ffffff;
+    --text: #444b52;
+    --muted: #777f87;
+    --border: #dce4ec;
+    --shadow: 0 2px 8px rgba(35, 83, 130, 0.16);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    direction: rtl;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.8;
+    min-height: 100vh;
+}
+
+/* =================================
+   رأس الموقع
+================================= */
+
+header {
+    background: #f4f4f4;
+    color: var(--primary);
+    padding: 28px 7%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    border-bottom: 1px solid #eeeeee;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+header p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* =================================
+   القسم الرئيسي
+================================= */
+
+.hero {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 55px 25px;
+    background: var(--white);
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.035);
+}
+
+.hero h2 {
+    color: var(--primary);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: 0 auto 28px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 2;
+}
+
+/* =================================
+   بطاقات الخدمات الرئيسية
+================================= */
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 650px;
+    margin: 35px auto 0;
+}
+
+.buttons .btn {
+    min-height: 105px;
+    padding: 22px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    text-decoration: none;
+    background: var(--white);
+    color: var(--text);
+    border: 1px solid #b9cde0;
+    border-radius: 13px;
+    box-shadow: var(--shadow);
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.25s ease;
+}
+
+.buttons .btn:hover {
+    border-color: var(--primary);
+    background: #f8fbff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 14px rgba(35, 83, 130, 0.18);
+}
+
+/* الأزرار العامة */
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+}
+
+.btn-secondary {
+    background: white;
+    color: var(--primary);
+    border: 1px solid var(--primary);
+}
+
+.btn-secondary:hover {
+    background: var(--primary-light);
+}
+
+/* =================================
+   صفحات تقديم ومتابعة الطلب
+================================= */
+
+.request-page {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 30px 20px;
+}
+
+.request-card,
+.request-form {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 30px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    box-shadow: var(--shadow);
+    text-align: right;
+}
+
+.request-card .request-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+}
+
+.request-form label,
+.request-card label {
+    display: block;
+    margin: 12px 0 6px;
+    color: var(--text);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.request-form input,
+.request-form select,
+.request-form textarea,
+.request-card input,
+.request-card select,
+.request-card textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: #fafbfc;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+.request-form input:focus,
+.request-form select:focus,
+.request-form textarea:focus,
+.request-card input:focus,
+.request-card select:focus,
+.request-card textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(50, 110, 174, 0.09);
+}
+
+.request-form textarea,
+.request-card textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.request-form button,
+.request-card button {
+    margin-top: 18px;
+    font-family: inherit;
+}
+
+/* =================================
+   لوحة الإدارة والإحصائيات
+================================= */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin: 25px 0 30px;
+}
+
+.stat-card {
+    padding: 22px;
+    background: white;
+    border: 1px solid #c5d7e8;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+}
+
+.stat-card h3 {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    color: var(--primary);
+    font-size: 27px;
+    font-weight: bold;
+}
+
+/* بطاقات الطلبات في الإدارة */
+
+#adminRequests > div {
+    background: white !important;
+    border: 1px solid var(--border);
+    border-right: 4px solid var(--primary);
+    padding: 20px;
+    margin: 18px 0;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+#adminRequests h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+#adminRequests p {
+    color: var(--text);
+    line-height: 1.9;
+    margin: 7px 0;
+}
+
+#adminRequests select {
+    padding: 10px;
+    margin: 10px 5px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-family: inherit;
+    background: white;
+}
+
+/* =================================
+   التذييل
+================================= */
+
+footer {
+    text-align: center;
+    margin-top: 35px;
+    padding: 22px;
+    background: #eeeeee;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* =================================
+   توافق الموقع مع الجوال
+================================= */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 22px 18px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .hero {
+        margin: 18px 12px;
+        padding: 35px 18px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .buttons {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+        gap: 14px;
+    }
+
+    .buttons .btn {
+        min-height: 85px;
+    }
+
+    .request-page {
+        margin: 15px 10px;
+        padding: 20px 8px;
+    }
+
+    .request-card,
+    .request-form {
+        padding: 20px 15px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .btn {
+        max-width: 100%;
+    }
+
+    footer {
+        padding: 18px 12px;
+    }
+}
